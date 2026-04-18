@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Britkena Services | Get a Free Quote</title>
+  <meta name="description" content="Contact Britkena Services for premium cleaning, fumigation, pest control, and property maintenance in Nairobi. Request a free quote or chat on WhatsApp." />
+  <meta name="keywords" content="cleaning services Kenya, fumigation Nairobi, pest control Kenya, office cleaning Kenya" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="https://wa.me/254700000000?text=Hi%20Britkena%20Services%2C%20I%20need%20a%20quote" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-bar-left">Nairobi, Kenya</div>
+        <div class="top-bar-right">
+          <a href="tel:+254700000000">+254 700 000 000</a>
+          <span>•</span>
+          <a href="mailto:info@britkena.co.ke">info@britkena.co.ke</a>
+        </div>
+      </div>
+    </div>
+    <div class="header-main">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Britkena Services home">
+          <span class="brand-mark">B</span>
+          <span class="brand-copy">
+            <span class="brand-strong">Britkena</span>
+            <span class="brand-accent">Services</span>
+          </span>
+        </a>
+        <button class="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a href="contact.html" class="button button-primary">Get Free Quote</a>
+          <a href="tel:+254700000000" class="button button-secondary">Call Now</a>
+        </div>
+      </div>
+      <div class="nav-drawer" aria-hidden="true">
+        <nav class="drawer-nav" aria-label="Mobile navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="drawer-actions">
+          <a href="contact.html" class="button button-primary full-width">Get Free Quote</a>
+          <a href="tel:+254700000000" class="button button-secondary full-width">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-hero">
+      <div class="container">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Request a free quote or schedule your service today.</h1>
+        <p class="hero-text">Our team is ready to provide professional cleaning, fumigation, and property maintenance across Nairobi and Kenya.</p>
+      </div>
+    </section>
+
+    <section class="section contact-grid">
+      <div class="container contact-layout">
+        <div class="contact-panel">
+          <div class="contact-info">
+            <p class="eyebrow">Contact details</p>
+            <h2>Direct access to premium service planning.</h2>
+            <p>Reach our Nairobi team for fast quotes, service scheduling, and expert advice across cleaning, fumigation, and maintenance.</p>
+            <div class="contact-meta">
+              <div>
+                <span>Phone</span>
+                <a href="tel:+254700000000">+254 700 000 000</a>
+              </div>
+              <div>
+                <span>Email</span>
+                <a href="mailto:info@britkena.co.ke">info@britkena.co.ke</a>
+              </div>
+              <div>
+                <span>Location</span>
+                <p>Nairobi, Kenya</p>
+              </div>
+            </div>
+            <a href="https://wa.me/254700000000?text=Hi%20Britkena%20Services%2C%20I%20need%20a%20quote" class="button button-secondary">Chat on WhatsApp</a>
+          </div>
+          <div class="contact-visual">
+            <img loading="lazy" src="https://images.pexels.com/photos/3747033/pexels-photo-3747033.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Professional cleaning team ready to serve" />
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-header">
+            <p class="eyebrow">Request a quote</p>
+            <h2>Submit your details and we’ll respond within one business hour.</h2>
+          </div>
+          <form class="contact-form" id="contact-form" onsubmit="submitForm(event)">
+            <div class="field-grid">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="field-grid">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+254 7XX XXX XXX" required />
+            </div>
+            <div class="field-grid">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="field-grid">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Residential Cleaning</option>
+                <option>Commercial Cleaning</option>
+                <option>Fumigation & Pest Control</option>
+                <option>Post-Construction Cleaning</option>
+                <option>Property Maintenance</option>
+              </select>
+            </div>
+            <div class="field-grid">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your property or request." required></textarea>
+            </div>
+            <button type="submit" class="button button-primary">Send Request</button>
+            <p class="form-note">A team member will respond within 1 business hour.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">Britkena Services</a>
+        <p>Premium cleaning, fumigation, pest control, and property maintenance across Nairobi.</p>
+      </div>
+      <div>
+        <p><strong>Email:</strong> info@britkena.co.ke</p>
+        <p><strong>Phone:</strong> +254 700 000 000</p>
+        <p><strong>Location:</strong> Nairobi, Kenya</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
